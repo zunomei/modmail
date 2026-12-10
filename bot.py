@@ -20,7 +20,7 @@ from aiohttp import ClientSession
 from discord.ext import commands, tasks
 from discord.ext.commands.view import StringView
 from emoji import UNICODE_EMOJI
-from pkg_resources import parse_version
+from packaging.version import parse as parse_version
 
 from core.utils import tryint
 
