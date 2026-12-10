@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "2484c4b40cb8351fa9e92cc6e277d1c4cf26c10693693bd45f1d9478a98699bf"
+            "sha256": "ac44fbdebaf365249a97dbdeb67c8dec174e84a0848404a582ca52d06d7cf6cc"
         },
         "pipfile-spec": 6,
         "requires": {
@@ -613,6 +613,15 @@
             "index": "pypi",
             "version": "==0.18.0"
         },
+        "setuptools": {
+            "hashes": [
+                "sha256:3ff8b3b5492a0aa66960f4419365a86b84e013070d4313e4d4a6894f5d64d6bc",
+                "sha256:ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2"
+            ],
+            "index": "pypi",
+            "markers": "python_version >= '3.10'",
+            "version": "==84.2.1"
+        },
         "six": {
             "hashes": [
                 "sha256:4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274",
@@ -1221,6 +1230,7 @@
                 "sha256:3ff8b3b5492a0aa66960f4419365a86b84e013070d4313e4d4a6894f5d64d6bc",
                 "sha256:ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2"
             ],
+            "index": "pypi",
             "markers": "python_version >= '3.10'",
             "version": "==84.2.1"
         },
