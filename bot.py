@@ -2,10 +2,8 @@ __version__ = "3.10.2"
 
 
 import asyncio
-try:
-    asyncio.get_event_loop()
-except RuntimeError:
-    asyncio.set_event_loop(asyncio.new_event_loop())
+# Disabled uvloop for Python 3.10 compatibility
+pass
 import copy
 import logging
 import os
