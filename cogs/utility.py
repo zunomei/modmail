@@ -20,7 +20,7 @@ from aiohttp import ClientResponseError
 from discord.enums import ActivityType, Status
 from discord.ext import commands, tasks
 from discord.ext.commands.view import StringView
-from pkg_resources import parse_version
+from packaging.version import parse as parse_version
 
 from core import checks, utils
 from core.changelog import Changelog

@@ -16,7 +16,7 @@ from subprocess import PIPE
 import discord
 from discord.ext import commands
 
-from pkg_resources import parse_version
+from packaging.version import parse as parse_version
 
 from core import checks
 from core.models import PermissionLevel, getLogger
