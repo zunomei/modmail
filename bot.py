@@ -1679,14 +1679,13 @@ class ModmailBot(commands.Bot):
 
 
 def main():
-    try:
-        # noinspection PyUnresolvedReferences
-        import uvloop
-
-        logger.debug("Setting up with uvloop.")
-        uvloop.install()
-    except ImportError:
-        pass
+   # try:
+#     import uvloop
+#
+#     logger.debug("Setting up with uvloop.")
+#     uvloop.install()
+# except ImportError:
+#     pass
 
     # check discord version
     if discord.__version__ != "1.7.3":
